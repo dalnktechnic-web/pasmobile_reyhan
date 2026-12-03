@@ -1,9 +1,11 @@
 import 'package:flutter/cupertino.dart';
 import 'package:get/get.dart';
+import 'package:pas_reyhan/menu/cart.dart';
+import 'package:pas_reyhan/menu/feat.dart';
+import 'package:pas_reyhan/menu/home.dart';
+import 'package:pas_reyhan/menu/checkout.dart';
 
 
-import '../menu/feat.dart';
-import '../menu/home.dart';
 import '../menu/profile.dart';
 
 class MainMenuController extends GetxController{
@@ -11,7 +13,9 @@ class MainMenuController extends GetxController{
   final List<Widget> listPages = [
     Home(),
     Feat(),
-    Profile()
+    Cart(),
+    Checkout(),
+    Profile(),
   ];
 
   void changePage(int index){

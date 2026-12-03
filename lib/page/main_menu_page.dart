@@ -21,7 +21,10 @@ class MainMenuPage extends StatelessWidget {
         items: [
           BottomNavigationBarItem(icon: Icon(Icons.home_outlined), label: 'Home'),
           BottomNavigationBarItem(icon: Icon(Icons.featured_play_list_outlined), label: 'Feat'),
+          BottomNavigationBarItem(icon: Icon(Icons.shopping_cart_outlined), label: 'Cart'),
+          BottomNavigationBarItem(icon: Icon(Icons.shopping_bag_outlined), label: 'Checkout'),
           BottomNavigationBarItem(icon: Icon(Icons.person_outline), label: 'Profile'),
+
         ],
       ),
     ));

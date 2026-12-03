@@ -2,7 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:pas_reyhan/routes.dart';
 import 'package:get/get.dart';
 
+import 'controller/cart_controller.dart';
+
 void main() {
+  Get.put(CartController());
   runApp(const MyApp());
 }
 
